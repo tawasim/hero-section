@@ -1,0 +1,14 @@
+.env
+api/config.php
+admin/_auth.php
+data/
+uploads/
+*.db
+*.zip
+venv/
+__pycache__/
+.pytest_cache/
+_backups/
+_upload/
+offline_setup/
+.claude/
